@@ -1,10 +1,23 @@
 {
   "name": "trainingrobots",
-  "version": "3.0.0",
-  "description": "From idea to physical product: requirements, parts and cost, KiCad and FreeCAD, testing, certification, supplier quotes, packaging, marketing and online sales, with recorded approvals before anything irreversible.",
-  "author": { "name": "senthildev", "url": "https://github.com/senthildev" },
+  "displayName": "TrainingRobots",
+  "version": "3.0.1",
+  "description": "Turn an electronics idea into a product you can sell: parts and cost, KiCad and FreeCAD design, testing, certification, supplier quotes, packaging and store listings. Asks before orders, payments or publishing.",
+  "author": {
+    "name": "senthildev",
+    "url": "https://github.com/senthildev"
+  },
   "homepage": "https://github.com/senthildev/trainingrobots-skill",
   "repository": "https://github.com/senthildev/trainingrobots-skill",
   "license": "MIT",
-  "keywords": ["hardware", "electronics", "product-development", "kicad", "freecad", "bom", "packaging", "manufacturing"]
+  "keywords": [
+    "hardware",
+    "electronics",
+    "product-development",
+    "kicad",
+    "freecad",
+    "bom",
+    "packaging",
+    "manufacturing"
+  ]
 }
