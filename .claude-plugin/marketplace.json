@@ -1,0 +1,12 @@
+{
+  "name": "trainingrobots-skill",
+  "description": "TrainingRobots: from idea to physical product.",
+  "owner": { "name": "senthildev", "url": "https://github.com/senthildev" },
+  "plugins": [
+    {
+      "name": "trainingrobots",
+      "source": "./plugins/trainingrobots",
+      "description": "Develop, cost, source, certify, package and launch an electronic product."
+    }
+  ]
+}

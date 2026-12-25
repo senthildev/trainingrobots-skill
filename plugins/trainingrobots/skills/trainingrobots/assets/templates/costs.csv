@@ -1,0 +1,12 @@
+item,kind,cost_100,cost_1000,notes
+PCB,unit,{{BLANKS}},
+Assembly and test,unit,{{BLANKS}},
+Enclosure,unit,{{BLANKS}},
+Packaging and insert,unit,{{BLANKS}},
+Freight and duty,unit,{{BLANKS}},
+Delivery to customer,unit,{{BLANKS}},
+Returns and warranty allowance,unit,{{BLANKS}},
+Certification,one_time,{{BLANKS}},total for the run
+Prototypes and samples,one_time,{{BLANKS}},before the first run
+Spares and minimum-order excess,one_time,{{BLANKS}},reel sizes and assembly loss
+Tooling,one_time,{{BLANKS}},total for the run
